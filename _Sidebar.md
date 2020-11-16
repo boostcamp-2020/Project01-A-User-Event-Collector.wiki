@@ -18,6 +18,6 @@
 * [데일리 회고]()
 
 🛠 **DevLog**
-* [Web]()
+* [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-Web)
 * [iOS]()
 
