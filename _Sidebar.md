@@ -1,0 +1,23 @@
+### *이름미정*
+[Home](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki)
+
+📒 **Rules**
+   + [그라운드 룰](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+   + [깃 사용방식](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Git-%EC%82%AC%EC%9A%A9%EB%B0%A9%EC%8B%9D)
+
+📄 **Plan**
+  + [백로그](https://docs.google.com/spreadsheets/d/1ZKoDOI1vLNiIdl8Q41IfCOOv_XcJLkwrgod0vjgg8Kw/edit#gid=0)
+  + [프로젝트 구조](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
+  + [API 명세]()
+  + [개발 환경]()
+
+✍️ **History**
+
+* [회의록]()
+* [데일리 스크럼]()
+* [데일리 회고]()
+
+🛠 **DevLog**
+* [Web]()
+* [iOS]()
+
