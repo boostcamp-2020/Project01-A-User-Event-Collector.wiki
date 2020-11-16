@@ -1,1 +1,1 @@
-[]()
+[next js 동작 원리](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/next-js-%EB%8F%99%EC%9E%91-%EC%9B%90%EB%A6%AC)
