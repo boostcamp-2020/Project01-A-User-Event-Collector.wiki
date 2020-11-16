@@ -19,5 +19,5 @@
 
 🛠 **DevLog**
 * [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-Web)
-* [iOS]()
+* [iOS](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-iOS)
 
