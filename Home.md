@@ -27,7 +27,7 @@
 ## ✍️ History
 ### [회의록]()
 
-### [📅 데일리 스크럼]()
+### [📅 데일리 스크럼](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 주차 | 일 | 월 | 화 | 수 | 목 | 금 | 토 
 --- | --- | --- | --- | --- | --- | --- | ---
