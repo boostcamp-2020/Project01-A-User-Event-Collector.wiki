@@ -4,7 +4,7 @@
 
 | J124  | J153  | J190  | S002  | S015 |
 | ----- | ----- | ----- | ----- |----- |
-| 유선규[(sunkest)](https://github.com/sunkest) | 이유택 | 조병건[(marulloc)](https://github.com/marulloc) | 강병민[(mike123789-dev)](https://github.com/mike123789-dev) | 류연수[(yeonduing)](https://github.com/yeonduing) |
+| 유선규[(sunkest)](https://github.com/sunkest) | 이유택[(lcpnine)](https://github.com/lcpnine) | 조병건[(marulloc)](https://github.com/marulloc) | 강병민[(mike123789-dev)](https://github.com/mike123789-dev) | 류연수[(yeonduing)](https://github.com/yeonduing) |
 
 ## 📑 목표
 > 기록을 남기자!  
