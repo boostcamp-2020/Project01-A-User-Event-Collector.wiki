@@ -1,4 +1,4 @@
-### *이름미정*
+### *무제*
 [Home](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki)
 
 📒 **Rules**
