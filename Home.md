@@ -39,9 +39,7 @@
 
 ### [📅 주간 회고]()
 
-주차 
-
-* [1주차](https://www.naver.com) 
+* [1주차](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0) 
 * 2주차 
 * 3주차 
 * 4주차 
