@@ -44,3 +44,8 @@
 * 3주차 
 * 4주차 
 * 5주차 
+
+🛠 **DevLog**
+* [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-Web)
+* [iOS](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-iOS)
+
