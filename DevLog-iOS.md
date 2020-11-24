@@ -5,3 +5,10 @@
 [노래 track list를 만들어보자! (part1: SwiftUI를 이용하여 Cell 디자인하기)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%EB%85%B8%EB%9E%98-track-list%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EC%9E%90!-(part1:-SwiftUI%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%98%EC%97%AC-Cell-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EA%B8%B0))
 
 [노래 track list를 만들어보자! (part2: List로 보여주기 및 ViewModel적용하기)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%EB%85%B8%EB%9E%98-track-list%EB%A5%BC-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EC%9E%90!-(part2:-List%EB%A1%9C-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0-%EB%B0%8F-ViewModel%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0))
+
+
+### 20/11/24 강병민
+
+[Combine 이해하기 (part1: @State와 @Binding)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-(part1:-@State%EC%99%80-@Binding))
+
+[Combine 이해하기 (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-(part2:-@StateObject,-@ObservedObject,-@Published))
