@@ -160,3 +160,6 @@ struct TrackCell_Previews: PreviewProvider {
 ![](https://i.imgur.com/7ZqFT6U.png)
 
 SwiftUI의 장점은 프리뷰를 통해서 다크모드일때도 쉽게 볼 수 있다는 점 입니다.
+
+## 참고 자료
+https://matteomanferdini.com/wp-content/uploads/2020/11/Diagram-for-the-MVVM-pattern-in-iOS-apps.png
