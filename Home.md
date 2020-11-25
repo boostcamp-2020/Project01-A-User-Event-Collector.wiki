@@ -21,7 +21,7 @@
 ## 📄 Plan
 * [백로그]()
 * [프로젝트 구조](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EC%A1%B0)
-* [API 명세]()
+* [API 명세](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/API-%EB%AA%85%EC%84%B8)
 * [개발 환경]()
 
 ## ✍️ History
