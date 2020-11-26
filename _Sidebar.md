@@ -21,3 +21,6 @@
 * [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-Web)
 * [iOS](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-iOS)
 
+🌟 **기술 공유**
+* [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Web-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
+* [iOS](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/iOS-%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0)
