@@ -1,4 +1,4 @@
-# k-Develop
+# K-Develop
 
 ## 팀원 💁🏻‍♀️💁🏻‍♂️
 
