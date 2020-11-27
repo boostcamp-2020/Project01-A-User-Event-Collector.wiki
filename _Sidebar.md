@@ -16,6 +16,7 @@
 * [회의록](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [데일리 스크럼](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 * [주간 회고]()
+* [피어세션](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%5BWeb%5D)
 
 🛠 **DevLog**
 * [Web](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/DevLog-Web)
