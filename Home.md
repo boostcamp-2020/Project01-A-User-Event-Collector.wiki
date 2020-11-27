@@ -32,7 +32,7 @@
 주차 | 일 | 월 | 화 | 수 | 목 | 금 | 토 
 --- | --- | --- | --- | --- | --- | --- | ---
 1주차 | 15 | [16](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [17](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [18](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [19](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 20 | 21
-2주차 | 22 | 23 | 24 | 25 | 26 | [27](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28
+2주차 | 22 | 23 | [24](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/2%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 25 | 26 | [27](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 28
 3주차 | 29 | 30 | 1 | 2 | 3 | 4 | 5
 4주차 | 6 | 7 | 8 | 9 | 10 | 11 | 12
 5주차 | 13 | 14 | 15 | 16 | 17 | 18 | 19
