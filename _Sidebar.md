@@ -1,4 +1,4 @@
-### *무제*
+### K-Develop
 [Home](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki)
 
 📒 **Rules**
