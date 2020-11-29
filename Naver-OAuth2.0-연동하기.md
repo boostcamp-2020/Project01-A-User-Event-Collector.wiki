@@ -88,7 +88,7 @@ Callback api
 
   * 이후 오는 응답에 다음처럼 profile정보 포함
 
-    * ```json
+    * ```javascript
       {
         resultcode: '00',
         message: 'success',
