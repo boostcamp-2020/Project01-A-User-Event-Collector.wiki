@@ -59,7 +59,7 @@ Callback URL의 경우 네이버 페이지에서 로그인을 성공적으로 �
   * redirect_url: 위에서 설정한 callbackURI를 `encodeURI`로 encode한 문자열
   * state:  사이트 간 요청 위조(cross-site request forgery) 공격을 방지하기 위해 애플리케이션에서 생성한 상태 토큰값으로 URL 인코딩을 적용한 값을 사용. 예측하기 어려운 문자열로 자유롭게 넣되, 유지만 하면 된다.
 
-```react
+```jsx
 const api_url = `https://nid.naver.com/oauth2.0/authorize?response_type=code&client_id=${clientID}&redirect_uri=${redirectURI}&state=${state}`;
 <a href={api_url}><img height='50' src='http://static.nid.naver.com/oauth/small_g_in.PNG'/></a>
 ```
