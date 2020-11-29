@@ -77,7 +77,7 @@ Callback api
     * state: 앞에서 정했던 state
 
     * ```javascript
-      `https://nid.naver.com/oauth2.0/token?grant_type=authorization_code&client_id=${clientID}&client_secret=${clientSecret}&code=${code}&state=${state}`
+      const url = `https://nid.naver.com/oauth2.0/token?grant_type=authorization_code&client_id=${clientID}&client_secret=${clientSecret}&code=${code}&state=${state}`
       ```
 
   * access_token을 받아 다음 url에 다음과 같이 요청
