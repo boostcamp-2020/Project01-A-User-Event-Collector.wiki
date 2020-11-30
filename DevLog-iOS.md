@@ -9,6 +9,6 @@
 
 ### 20/11/24 강병민
 
-[SwiftUI에서 View와 Model Binding (part1: @State와 @Binding)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-(part1:-@State%EC%99%80-@Binding))
+[SwiftUI에서 View와 Model Binding (part1: @State와 @Binding)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part1:-@State%EC%99%80-@Binding))
 
-[SwiftUI에서 View와 Model Binding (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-(part2:-@StateObject,-@ObservedObject,-@Published))
+[SwiftUI에서 View와 Model Binding (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part2:-@StateObject,-@ObservedObject,-@Published))
