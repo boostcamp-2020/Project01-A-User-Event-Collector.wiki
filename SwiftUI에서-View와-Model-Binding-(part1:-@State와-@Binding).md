@@ -1,6 +1,4 @@
 
-
-
 SwiftUI와 Combine을 이용하면서 가장 많이 보게될 propertyWrapper인
 
 @State, @Binding @ObservedObject @Published에대해서 정리해보았습니다
