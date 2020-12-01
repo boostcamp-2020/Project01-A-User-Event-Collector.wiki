@@ -4,3 +4,4 @@
 - [Prisma와 친구하기](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Prisma-%EC%82%AC%EC%9A%A9%EA%B8%B0)
 - [Vercel 배포기](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Vercel-%EB%B0%B0%ED%8F%AC%EA%B8%B0)
 - [Naver OAuth2.0 연동하기](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Naver-OAuth2.0-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0)
+- [Front DEV flow with Storybook](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/_new)
