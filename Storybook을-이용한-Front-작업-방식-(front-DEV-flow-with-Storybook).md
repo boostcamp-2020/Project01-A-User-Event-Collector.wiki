@@ -1,4 +1,5 @@
 # ***Storybook***을 이용한 ***Front*** 작업 방식
+
 > 1차 작성: 조병건 @marulloc <br>
 > 2차 수정: 유선규 @sunkest - eslint(react/jsx-props-no-spreading)
 > <br>
@@ -6,6 +7,7 @@
 우리의 ~~얄팍한 지식~~으로 고민해본 결과,
 
 ***Storybook***은 
+
 1. UI ***testing*** tool이면서, 
 2. UI ***style 설정을 편리하게 만들어주는*** tool이다.
 
@@ -26,87 +28,90 @@
 
 ----
 
-1.  [🗂Img.interface.ts]에 ***Interface 정의*** 
-    
-    - **Style**에 사용할 인터페이스 (CSS 속성에 대한 인터페이스)
-    ``` interface ImgStyles { }```
-    
-    - **Props**에 사용할 인터페이스 (변수에 대한 인터페이스)
-    Style 인터페이스를 ***상속***해서 Prop 속성들 추가
-    ``` interface ImgProps extends ImgStyles{ }```
-    물론, 파생될 컴포넌트를 작성하기 전에, 
-어떤 style과 어떤 props가 필요할 것인지 논의해야 된다. 
-<br>
-    
+1. [🗂Img.interface.ts]에 ***Interface 정의*** 
+
+   - **Style**에 사용할 인터페이스 (CSS 속성에 대한 인터페이스)
+     ``` interface ImgStyles { }```
+
+   - **Props**에 사용할 인터페이스 (변수에 대한 인터페이스)
+     Style 인터페이스를 ***상속***해서 Prop 속성들 추가
+     ``` interface ImgProps extends ImgStyles{ }```
+     물론, 파생될 컴포넌트를 작성하기 전에, 
+     어떤 style과 어떤 props가 필요할 것인지 논의해야 된다. 
+     <br>
+
 2. ***Storybook***에 로드하기 위한, template 컴포넌트 작성
-        Storybook의 control을 사용하여 스타일들을 변경하기 위해 
-        template, arg를 이용하여 작성한다.
-        
-    
-    - [🗂Img.style.ts]에 **Storybook 사용을 위한 템플릿용 Styled Component 작성**     
-        
-        ```jsx=
-        const StyledImg = styled.img<ImgStyles>`
-          object-fit: cover;
-          width: ${({ width }) => width}rem;
-          height: ${({ height }) => height}rem;
-          border-radius: ${({ borderRadius }) => borderRadius}%;
-      src: ${({ src }) => src};
-    `;
-        
-        export default StyledImg;
-    ```
-        
-    - [🗂index.tsx]에 **Storybook 사용을 위한 템플릿용 tsx 작성**
-        
-        ```jsx=
-        /* TSX, for using storybook */
-    const Img: React.FC<ImgProps> = ({ width, height, src, borderRadius }: ImgProps) => {
-          return <StyledImg width={width} height={height} src={src} borderRadius={borderRadius} />;
-    };
-    
-        export default Img;
-```
-        
-    - [🗂index.stories.tsx]에 ***어쩌구 저쩌구.Stories.tsx 작성*** 
-    
-       template.bind + args를 사용하는 방식을 이용해야, addon이 변수들을 config 하기 쉽고, storybook에서 스타일 속성 값을 다양하게 바꿔가면서, 입맛에 맞는 스타일을 정할 수 있다.
-    
-        ~~(근데 꼭 args를 쓰지 않아도 storybook의 control 탭에서 속성 값 변경이 가능한 것으로 보임...)~~
-    
-        ```jsx=
-        import React from "react";
-    import Img from ".";
-        import { Story } from "@storybook/react/types-6-0";
-        import { ImgProps } from "./Img.interface";
-    
-        export default {
-      title: "Img",
-          component: Img,
-    };
-    
-        const Template: Story<ImgProps> = (args) => <Img {...args} />;
-    
-        export const TemplateImg = Template.bind({});
-        ```
+       Storybook의 control을 사용하여 스타일들을 변경하기 위해 
+       template, arg를 이용하여 작성한다.
        
-       * storybook의 document에서 권장하는 대로 작성 했음에도 eslint에서 eslint(react/jsx-no-props-spreading)라는 에러를 발생시킨다. 이에 대해서는 맨 아래에 후술.
+
+   - [🗂Img.style.ts]에 **Storybook 사용을 위한 템플릿용 Styled Component 작성**     
+
+     ```jsx=
+     const StyledImg = styled.img<ImgStyles>`
+       object-fit: cover;
+       width: ${({ width }) => width}rem;
+       height: ${({ height }) => height}rem;
+       border-radius: ${({ borderRadius }) => borderRadius}%;
+       src: ${({ src }) => src};
+     `;
+     
+     export default StyledImg;
+     ```
+
+   - [🗂index.tsx]에 **Storybook 사용을 위한 템플릿용 tsx 작성**
+
+     ```jsx=
+     /* TSX, for using storybook */
+     const Img: React.FC<ImgProps> = ({ width, height, src, borderRadius }: ImgProps) => {
+       return <StyledImg width={width} height={height} src={src} borderRadius={borderRadius} />;
+     };
+     
+     export default Img;
+     ```
+
+   - [🗂index.stories.tsx]에 ***어쩌구 저쩌구.Stories.tsx 작성*** 
+
+     template.bind + args를 사용하는 방식을 이용해야, addon이 변수들을 config 하기 쉽고, storybook에서 스타일 속성 값을 다양하게 바꿔가면서, 입맛에 맞는 스타일을 정할 수 있다.
+
+      ~~(근데 꼭 args를 쓰지 않아도 storybook의 control 탭에서 속성 값 변경이 가능한 것으로 보임...)~~
+
+      ```jsx=
+      import React from "react";
+      import Img from ".";
+      import { Story } from "@storybook/react/types-6-0";
+      import { ImgProps } from "./Img.interface";
+     
+      export default {
+        title: "Img",
+        component: Img,
+      };
+     
+      const Template: Story<ImgProps> = (args) => <Img {...args} />;
+     
+      export const TemplateImg = Template.bind({});
+      ```
+
+     * storybook의 document에서 권장하는 대로 작성 했음에도 eslint에서 eslint(react/jsx-no-props-spreading)라는 에러를 발생시킨다. 이에 대해서는 맨 아래에 후술.
 
 <br>
 
 3. [🗂Storybook]에서 ***Storybook을 이용하여, 파생될 컴포넌트의 속성값을 정한다.***
-    Storybook에서 스타일 값을 바꿔가면서, 
-    ```=
-    (ex) Magzine page에 등장하는 Img는 width가 300px, height는 400px이면 되겠다
-    (ex) Album 표지에 등장하는 Img는 width가 100px, heiht 100px, border-radius는 50px이면 되겠다. 
-    ```
-    이렇게 파생될 컴포넌트에 대한 스타일 값을 확정한다.
+   Storybook에서 스타일 값을 바꿔가면서, 
+
+   ```=
+   (ex) Magzine page에 등장하는 Img는 width가 300px, height는 400px이면 되겠다
+   (ex) Album 표지에 등장하는 Img는 width가 100px, heiht 100px, border-radius는 50px이면 되겠다. 
+   ```
+
+   이렇게 파생될 컴포넌트에 대한 스타일 값을 확정한다.
 
 <br>
 
 
 4. [🗂Img.style.ts]에 ***확정된 스타일 값을 기반으로, style option 객체를 선언한다.***
    위에서 정의한, style inteface를 따르면 된다. 
+
    ```jsx=
    const MagazineImgStyles: ImgStyles = {
       width: 300,
@@ -123,24 +128,26 @@
 <br>
 
 5. [🗂index.tsx]에 ***실제 view를 만들 때, 사용 할 컴포넌트를 반환하는 tsx 코드를 작성한다.***
-   
+
    ```jsx=
     /* TSX, for using in code line */
     const MagazineImg: React.FC<ImgProps> = ({ src }: ImgProps) => {
       return <StyledImg {...MagazineImgStyles} src={src} />;
- };
+    };
    
     const AlbumImg: React.FC<ImgProps> = ({ src }: ImgProps) => {
       return <StyledImg {...AlbumImgStyles} src={src} />;
- };
+    };
    
     export { MagazineImg, AlbumImg };
-```
-* 이렇게 코드를 작성하면 eslint에서 eslint(react/jsx-no-props-spreading) 에러를 여기서도 발생시킨다. 이에 대해서는 맨 아래에 후술.
-   
+   ```
+
+   * 이렇게 코드를 작성하면 eslint에서 eslint(react/jsx-no-props-spreading) 에러를 여기서도 발생시킨다. 이에 대해서는 맨 아래에 후술.
+
    <br>
-   
+
 6. [🗂FREE~] ***이제 외부에서, props만 넘겨주면서 컴포넌트를 사용 할 수 있다.***
+
    ```jsx
    <MagazineImg src={"examp.img"} />
    ```
@@ -163,6 +170,7 @@
 <br>
 
 # 파일 별 코드 
+
 🗂 Img <br>
 ├── Img.interface.ts <br>
 ├── Img.style.ts <br>
@@ -172,6 +180,7 @@
 <br>
 
 ### Img.interface.ts
+
 ```jsx=
 import "styled-components";
 
@@ -192,6 +201,7 @@ export type { ImgStyles, ImgProps };
 <br>
 
 ### Img.style.ts
+
 ```jsx=
 import styled from "styled-components";
 import { ImgStyles } from "./Img.interface";
@@ -226,6 +236,7 @@ export { MagazineImgStyles, AlbumImgStyles };
 <br>
 
 ### index.stories.tsx
+
 ```jsx=
 import React from "react";
 import Img from ".";
@@ -246,6 +257,7 @@ export const TemplateImg = Template.bind({});
 <br>
 
 ### index.tsx
+
 ```jsx=
 import React from "react";
 import StyledImg, { MagazineImgStyles, AlbumImgStyles } from "./Img.style";
