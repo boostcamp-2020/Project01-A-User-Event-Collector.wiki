@@ -1,6 +1,7 @@
 # ***Storybook***을 이용한 ***Front*** 작업 방식
 > 1차 작성: 조병건 @marulloc <br>
 > 2차 수정: 유선규 @sunkest - eslint(react/jsx-props-no-spreading)
+<br>
 우리의 ~~얄팍한 지식~~으로 고민해본 결과,
 
 ***Storybook***은 
