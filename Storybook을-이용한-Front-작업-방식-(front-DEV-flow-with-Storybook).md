@@ -317,5 +317,5 @@ const Button = props => {
 
 storybook에서 제공되는 코드는 위의 조건에 해당되지 않으며,
 
-위에서 언급된 그 외의 코드들은 spread operator로 변경될 가능성이 없는 css styles 요소만 전달하고 있어 위에서 언급된 조건에 해당되지 않는다. 따라서 eslint에 해당 rule을 'warn' 단계로 완화하여 사용하기로 했다.
+위에서 언급된 그 외의 spread operator로 전달된 코드들은 변경될 가능성이 없는 css styles 요소만 전달하고 있어 위에서 언급된 조건에 해당되지 않는다. 따라서 eslint에 해당 rule을 'warn' 단계로 완화하여 사용하기로 했다.
 
