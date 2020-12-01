@@ -63,7 +63,8 @@
         ```
 
     - [🗂index.stories.tsx]에 ***어쩌구 저쩌구.Stories.tsx 작성*** 
-    template.bind + args를 사용하는 방식을 이용해야, addon이 변수들을 config 하기 쉽고, storybook에서 스타일 속성 값을 다양하게 바꿔가면서, 입맛에 맞는 스타일을 정할 수 있다.
+
+       template.bind + args를 사용하는 방식을 이용해야, addon이 변수들을 config 하기 쉽고, storybook에서 스타일 속성 값을 다양하게 바꿔가면서, 입맛에 맞는 스타일을 정할 수 있다.
     
         ~~(근데 꼭 args를 쓰지 않아도 storybook의 control 탭에서 속성 값 변경이 가능한 것으로 보임...)~~
     
