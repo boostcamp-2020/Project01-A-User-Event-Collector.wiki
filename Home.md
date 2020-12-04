@@ -43,7 +43,7 @@
 
 * [1주차](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0) 
 * [2주차](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84%ED%9A%8C%EA%B3%A0) 
-* 3주차 
+* [3주차](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 * 4주차 
 * 5주차 
 
