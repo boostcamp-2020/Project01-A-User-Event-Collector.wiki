@@ -10,6 +10,12 @@
 
 [SwiftUI에서 View와 Model Binding (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part2:-@StateObject,-@ObservedObject,-@Published))
 
+[SwiftUI에서 View와 Model Binding (part3: @ @EnvironmentObject)]()
+
+[Combine을 이용힌 chaining]()
+
+[SwiftUI와 Combine을 잘 활용해보자]
+
 ### S015 류연수
 
 [SwiftUI) NavigationLink와 Memory Leak](https://yeonduing.tistory.com/47)
