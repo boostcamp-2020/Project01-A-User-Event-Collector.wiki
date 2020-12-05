@@ -16,6 +16,9 @@
 
 [SwiftUI와 Combine을 잘 활용해보자]()
 
+[사용자 이벤트 수집]()
+
+
 ### S015 류연수
 
 [SwiftUI) NavigationLink와 Memory Leak](https://yeonduing.tistory.com/47)
