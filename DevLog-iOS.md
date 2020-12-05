@@ -10,7 +10,7 @@
 
 [SwiftUI에서 View와 Model Binding (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part2:-@StateObject,-@ObservedObject,-@Published))
 
-[SwiftUI에서 View와 Model Binding (part3: @ @EnvironmentObject)]()
+[SwiftUI에서 View와 Model Binding (part3: @ @EnvironmentObject)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part3:-@EnvironmentObject))
 
 [Combine을 이용힌 chaining]()
 
