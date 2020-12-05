@@ -12,3 +12,17 @@
 [SwiftUI에서 View와 Model Binding (part1: @State와 @Binding)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part1:-@State%EC%99%80-@Binding))
 
 [SwiftUI에서 View와 Model Binding (part2: @StateObject, @ObservedObject, @Published)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part2:-@StateObject,-@ObservedObject,-@Published))
+
+### S015 류연수
+
+[SwiftUI) NavigationLink와 Memory Leak](https://yeonduing.tistory.com/47)
+
+[URL로 비동기 이미지 생성하기 - Combine과 Network](https://yeonduing.tistory.com/46)
+
+[SwiftUI) ViewBuilder 와 guard let](https://yeonduing.tistory.com/45)
+
+[SwiftUI) ObservableObject와 상속](https://yeonduing.tistory.com/44)
+
+[SwiftUI) MVVM과 Combine](https://yeonduing.tistory.com/41)
+
+[SwiftUI) 다이나믹 리스트](https://yeonduing.tistory.com/40)
