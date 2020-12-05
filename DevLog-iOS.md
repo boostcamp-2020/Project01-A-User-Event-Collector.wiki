@@ -14,7 +14,7 @@
 
 [Combine을 이용힌 chaining]()
 
-[SwiftUI와 Combine을 잘 활용해보자]
+[SwiftUI와 Combine을 잘 활용해보자]()
 
 ### S015 류연수
 
