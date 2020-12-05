@@ -12,7 +12,7 @@
 
 [SwiftUI에서 View와 Model Binding (part3: @ @EnvironmentObject)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part3:-@EnvironmentObject))
 
-[Combine을 이용힌 chaining]()
+[Combine을 이용힌 chaining](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%9E%8C-chaining-(feat.-SearchView))
 
 [SwiftUI와 Combine을 잘 활용해보자]()
 
