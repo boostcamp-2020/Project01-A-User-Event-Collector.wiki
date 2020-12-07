@@ -16,7 +16,7 @@
 
 [SwiftUI와 Combine을 잘 활용해보자]()
 
-[사용자 이벤트 수집]()
+[Protocol 기반의 Analytics System을 만들어보자]()
 
 
 ### S015 류연수
