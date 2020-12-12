@@ -1,4 +1,4 @@
-```javascript
+```tsx
 const IndexPage: React.FC = () => {
   return (
     <Collector eventConfig={EventObjectExample} dispatch={console.log}>
