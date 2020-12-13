@@ -91,7 +91,6 @@ struct SampleSubView: View {
 
 그럼 이제 부모 View에서는 해당값을 넘겨줘야겠죠?
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/15533f81-0a1a-44b8-b5ff-9c956febf32b/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/15533f81-0a1a-44b8-b5ff-9c956febf32b/Untitled.png)
 
 이때 주의해야할 점은 isOn이 아니라 $isOn을 넘기는것입니다.
 
