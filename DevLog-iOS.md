@@ -12,9 +12,7 @@
 
 [SwiftUI에서 View와 Model Binding (part3: @ @EnvironmentObject)](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/SwiftUI%EC%97%90%EC%84%9C-View%EC%99%80-Model-Binding-(part3:-@EnvironmentObject))
 
-[Combine을 이용힌 chaining](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%9E%8C-chaining-(feat.-SearchView))
-
-[SwiftUI와 Combine을 잘 활용해보자]()
+[Combine을 이용한 chaining](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Combine%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%9E%8C-chaining-(feat.-SearchView))
 
 [Protocol 기반의 Analytics System을 만들어보자](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/Protocol-%EA%B8%B0%EB%B0%98%EC%9D%98-Analytics-System%EC%9D%84-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EC%9E%90)
 
