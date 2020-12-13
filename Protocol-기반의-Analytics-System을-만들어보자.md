@@ -1,10 +1,10 @@
 
 ### 목표
 
-- 이벤트를 로깅하는것은 매우쉬워야한다 (UIKit view controller 기준 "한줄") (SwiftUI view/view model 기준 "한줄")
-- 이벤트를 어딘가에 보낼수 있어야한다 (BE 서버, CoreData ... )
-- 테스트 가능해야한다
-- 이벤트를 새로 추가/제거/수정 하는것이 쉬워야한다.
+- 이벤트를 로깅하는것은 매우 쉬워야합니다 (UIKit view controller 기준 "한줄") (SwiftUI view/view model 기준 "한줄")
+- 이벤트를 어딘가에 보낼수 있어야합니다 (BE 서버, CoreData ... )
+- 테스트 가능해야합니다
+- 이벤트를 새로 추가/제거/수정 하는것이 쉬워야합니다.
 
 ### 피하고자 하는것
 
@@ -16,23 +16,33 @@
 
 - 물론 결국 저장되고 보내지는 형태는 string이야 하겠지만, 이벤트 자체의 identifier가 string이 된다면, 나중에 유지보수가 매우 힘들어 질 것이다.
 
-### **큰 흐름**
 
-구현하고자 하는 analytics system(분석 시스템)은 크게 3가지로 나뉘어있다.
 
-1. `AnalyticsEvent`
-    - analytics system이 제공하는 모든 **이벤트들**.
-    - ~~enum으로 정의되어 있다.~~ 프로토콜로 정의되어 있다.
-2. `AnalyticsManager`
-    - 이벤트를 로깅하기 위한 최상단 API, 실제로 로깅을하지는 않고,
-    - `AnalyticsEngine`을 이용하여 보낼것이다.
-3. `AnalyticsEngine`
-    - 직접적으로 로깅 전송/저장을 담당한다.
-    - 프로토콜로 정의 ( Engine을 갈아끼우는것을 쉽게 하기 위해서 )
+## 구성요소
+
+**1. AnalyticsEvent**
+&emsp; 현재 수집기가 제공하는 모든 이벤트
+&emsp; 프로토콜로 정의
+
+**2. AnalyticsManager**
+&emsp; 이벤트를 로깅하기 위한 최상단 API
+
+**3. AnalyticsEngine**
+&emsp; 직접적으로 이벤트 로깅의 전송/저장을 담당
+&emsp; 프로토콜로 정의
+
+<br>
+
+### 이벤트의 흐름
+![](https://i.imgur.com/gHEZrYz.gif)
+
+
+<br>
+
 
 ## `AnalyticsEvent`
 
-처음에 생각했던것은 enum이었다....([참고](https://www.swiftbysundell.com/articles/building-an-enum-based-analytics-system-in-swift/#lets-get-coding))
+처음에 생각했던것은 enum이었습니다....([참고](https://www.swiftbysundell.com/articles/building-an-enum-based-analytics-system-in-swift/#lets-get-coding))
 
 ```swift
 enum AnalyticsEvent {
@@ -46,7 +56,7 @@ enum AnalyticsEvent {
 }
 ```
 
-그리고 해당 event를 매핑할떄는 computed properties를 이용해야한다. 
+그리고 해당 event를 매핑할떄는 computed properties를 이용합니다.
 
 ```swift
 extension AnalyticsEvent {
@@ -87,7 +97,10 @@ extension AnalyticsEvent {
 1. AnalyticsEvent 하나 추가 할때 마다 name과 meta data를  switch self하면서 지정해줘야한다
 2. 현재 앱에서 존재하는 모든 이벤트가 하나에 모여있다
 
-그래서 protocol과 struct를 이용하는게 좋다고 생각이 들었다 ([참고1](https://matt.diephouse.com/2017/12/when-not-to-use-an-enum/) & [참고2](https://davedelong.com/blog/2017/12/07/misusing-enums/))
+그래서 protocol과 struct를 이용하는것으로 바꿨습니다. ([참고1](https://matt.diephouse.com/2017/12/when-not-to-use-an-enum/) & [참고2](https://davedelong.com/blog/2017/12/07/misusing-enums/))
+참고 했던 [사이트의](https://matt.diephouse.com/2017/12/when-not-to-use-an-enum/) 말을 빌려보자면...
+
+> But where the enum required two large computed properties, the struct has a simple init and its data is localized to a small func or let. (And as of today, it’s much easier to make the struct version Equatable/Hashable.) -Matt Diephouse
 
 ```swift
 protocol AnalyticsEvent {
@@ -115,20 +128,26 @@ struct PlayerEvent: AnalyticsEvent {
 		.
 ```
 
-이때  struct 내에서 type method를 쓰면 매우 편리하다! 
+이때  struct 내에서 type method를 쓰면 매우 편리합니다! 
 
 [https://docs.swift.org/swift-book/LanguageGuide/Methods.html](https://docs.swift.org/swift-book/LanguageGuide/Methods.html) (기억을 한번 되살려보면...)
 
-이렇게 할때의 장점은 event를 새로 추가하는게 쉬워졌고, 관련되어있는 이벤트끼리 묶어 줄수 있다는 접이다.
+이렇게 할때의 장점은 크게 두가지입니다.
 
-또, 다음과 같이 필요한 이벤트만 찾아볼수 있다는 점이다.
+**이벤트의 간편한 확장성**
 
-![image](https://user-images.githubusercontent.com/64558078/101330696-46534e00-38b6-11eb-9103-7216359bbbf4.png)
+`AnalyticEvent이` protocol로 구현함으로써, 새로운 이벤트를 추가하는것은 매우 간편해집니다. 
+
+![](https://i.imgur.com/fCncpdR.gif)
+
+**이벤트 type checking**
+
+`AnalyticEvent` protocol을 채택하는 custom type의 이벤트를 구현함으로써, 원하는 이벤트에 대한 자동완성 결과를 볼수 있습니다.
+
+![](https://i.imgur.com/MSw2rnw.png)
 
 
-참고 했던 [사이트의](https://matt.diephouse.com/2017/12/when-not-to-use-an-enum/) 말을 빌려보자면...
 
-> But where the enum required two large computed properties, the struct has a simple init and its data is localized to a small func or let. (And as of today, it’s much easier to make the struct version Equatable/Hashable.) -Matt Diephouse
 
 ## `AnalyticsEngine`
 
@@ -140,44 +159,32 @@ protocol AnalyticsEngine: class {
 }
 ```
 
-이렇게 프로토콜로 빼놓으면 다양한  engine을 갈아끼우는것이 매우 편리해진다
 
-테스르 할떄는 테스트용엔젠, 
+**엔진의 다양한 구현**
 
-디버깅할때는 디버깅용 엔진
+`AnalyticsEngine` protocol을 채택하는 엔진을 다양하게 구현할수 있습니다.
+그리고 상황에 맞게 필요한 엔진을 갈아 끼우는것도 매우 쉽습니다.
 
-오프라인일때는 coredate, 온라인일때는 backend server .. 등 그떄그때 필요한 엔진을 사용하면된다.
+![](https://i.imgur.com/s13yZNi.gif)
 
-현재 **디버깅**용으로 만든 엔진은 다음과 같다
+또한, AnalyticsManager는 다수의 엔진을 가질 수도 있습니다.
+실제로 저희 앱에서는 back end server를 위한 `engine`과 core data를 위한 `engine` 두개를 구현하고 주입했습니다.
 
-```swift
-class MockAnalyticsEngine: AnalyticsEngine {
-
-    func sendAnalyticsEvent(named name: String, metadata: [String: String]) {
-        print("\(name)")
-        metadata.forEach { key, value in
-            print("ㄴ \(key) : \(value)")
-        }
-    }
-    
-}
-```
 
 ## `AnalyticsManager`
 
-마지막으로 event와 engine을 이어줄 manager를 구현해보자
+마지막으로 event와 engine을 이어줄 manager를 구현해봅니다.
 
 이친구가 engine을 가지고
-이벤트를 받으면 해당 engine한테 넘겨주는 역할을 하게된다.
+이벤트를 받으면 해당 engine한테 넘겨주는 역할을 하게됩니다.
 
 ```swift
 class AnalyticsManager {
     private let engine: AnalyticsEngine
 
-    init(engine: AnalyticsEngine) {
-        self.engine = engine
-    }
-
+    '
+    '
+    '
     func log(_ event: AnalyticsEvent) {
         engine.sendAnalyticsEvent(named: event.name, metadata: event.metadata)
     }
@@ -229,15 +236,19 @@ struct TodayView: View {
 '
 '
 '
-		.onAppear(perform: {
+    .onAppear(perform: { 
 		            manager.log(ScreenEvent.screenViewed(.today))
-		            viewModel.fetchAll()
 		        })
 ```
 
 이렇게 순수하게 로깅을 위한 코드는 
 
-`manager.log(ScreenEvent.screenViewed(.today))` 한줄이 된다
+`manager.log(ScreenEvent.screenViewed(.today))` 한줄이 됩니다.
+
+
+
+
+
 
 
 
