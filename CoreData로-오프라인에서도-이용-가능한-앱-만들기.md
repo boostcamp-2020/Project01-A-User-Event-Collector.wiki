@@ -43,3 +43,8 @@ CoreData에서 가장 중요한 부분이라고 할 수 있습니다. CoreData�
 
 ![추가 001](https://user-images.githubusercontent.com/60538517/102004829-ae42e200-3d57-11eb-8b86-be81fa8235aa.jpeg)
 
+## 활용
+코어데이터를 통해 네트워크 연결이 끊긴 상태에서도 보관함은 작동하며 이미지도 저장됩니다.
+
+### 화면
+<img width="286" alt="loginPage" src="https://user-images.githubusercontent.com/60538517/101667132-4e67e500-3a92-11eb-9d35-e7d0bc1ffab3.png">   <img width="286" alt="loginPage" src="https://user-images.githubusercontent.com/60538517/101673771-eff33480-3a9a-11eb-8236-23f78adea93d.png">
