@@ -47,4 +47,4 @@ CoreData에서 가장 중요한 부분이라고 할 수 있습니다. CoreData�
 코어데이터를 통해 네트워크 연결이 끊긴 상태에서도 보관함은 작동하며 이미지도 저장됩니다.
 
 ### 화면
-<img width="286" alt="loginPage" src="https://user-images.githubusercontent.com/60538517/101667132-4e67e500-3a92-11eb-9d35-e7d0bc1ffab3.png">   <img width="286" alt="loginPage" src="https://user-images.githubusercontent.com/60538517/101673771-eff33480-3a9a-11eb-8236-23f78adea93d.png">
+<img width="592" alt="스크린샷 2020-12-13 오후 3 47 51" src="https://user-images.githubusercontent.com/60538517/102005229-9325a180-3d5a-11eb-951c-42ec9ba3d5cd.png">
