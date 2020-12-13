@@ -50,5 +50,6 @@ CoreData에서 가장 중요한 부분이라고 할 수 있습니다. CoreData�
 <img width="592" alt="스크린샷 2020-12-13 오후 3 47 51" src="https://user-images.githubusercontent.com/60538517/102005229-9325a180-3d5a-11eb-951c-42ec9ba3d5cd.png">
 
 ## 참고
+- [Core Data](https://developer.apple.com/documentation/coredata)
 - [Core Data singleton manager](https://stackoverflow.com/questions/6335767/core-data-singleton-manager)
 - [Multiple NSEntityDescriptions Claim NSManagedObject Subclass](https://stackoverflow.com/questions/51851485/multiple-nsentitydescriptions-claim-nsmanagedobject-subclass)
