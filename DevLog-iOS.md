@@ -19,6 +19,10 @@
 
 ### S015 류연수
 
+[서버로 post할 때 json 형식으로 보내기](https://yeonduing.tistory.com/49)
+
+[코어데이터 마이그레이션](https://yeonduing.tistory.com/48)
+
 [CoreData로 오프라인에서도 이용 가능한 앱 만들기](https://github.com/boostcamp-2020/Project01-A-User-Event-Collector/wiki/CoreData%EB%A1%9C-%EC%98%A4%ED%94%84%EB%9D%BC%EC%9D%B8%EC%97%90%EC%84%9C%EB%8F%84-%EC%9D%B4%EC%9A%A9-%EA%B0%80%EB%8A%A5%ED%95%9C-%EC%95%B1-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 
 [SwiftUI) NavigationLink와 Memory Leak](https://yeonduing.tistory.com/47)
