@@ -19,6 +19,8 @@
 
 ### S015 류연수
 
+[SwiftUI) 사용자 이벤트 수집 및 Alert로 확인](https://yeonduing.tistory.com/50)
+
 [서버로 post할 때 json 형식으로 보내기](https://yeonduing.tistory.com/49)
 
 [코어데이터 마이그레이션](https://yeonduing.tistory.com/48)
